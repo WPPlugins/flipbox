@@ -1,0 +1,9 @@
+{
+	"name": "block/flipbox",
+	"title": "Flipbox",
+	"category": "widgets",
+	"description": "Flipbox",
+	"textdomain": "flipbox",
+	"editorScript": "file:./build/index.js",
+	"style": "file:./build/style-index.css"
+}

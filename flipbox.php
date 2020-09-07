@@ -3,7 +3,7 @@
  * Plugin Name:     Flipbox
  * Plugin URI: 		https://essential-blocks.com
  * Description:     Deliver your content beautifully to grab attention with an animated Flipbox block.
- * Version:         1.0.1
+ * Version:         1.0.2
  * Author:          WPDeveloper
  * Author URI: 		https://wpdeveloper.net
  * License:         GPL-2.0-or-later
@@ -20,12 +20,8 @@
  * @see https://developer.wordpress.org/block-editor/tutorials/block-tutorial/applying-styles-with-stylesheets/
  */
 
-if( ! class_exists('EB_Font_Loader') ) {
-	require_once __DIR__ . '/includes/font-loader.php';
-}
-if( ! class_exists('EB_Post_Meta') ) {
-	require_once __DIR__ . '/includes/post-meta.php';
-}
+require_once __DIR__ . '/includes/font-loader.php';
+require_once __DIR__ . '/includes/post-meta.php';
 
 function create_block_flipbox_block_init() {
 	$dir = dirname( __FILE__ );
